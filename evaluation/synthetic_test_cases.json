@@ -1,0 +1,7 @@
+[
+  {"text": "john.doe@example.com", "type": "EMAIL"},
+  {"text": "+91 9876543210", "type": "PHONE"},
+  {"text": "192.0.2.1", "type": "IP_ADDRESS"},
+  {"text": "123-45-6789", "type": "SSN"},
+  {"text": "4111 1111 1111 1111", "type": "CREDIT_CARD"}
+]

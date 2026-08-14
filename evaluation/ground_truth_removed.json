@@ -1,0 +1,586 @@
+[
+  {
+    "text": "KSH INTERNATIONAL LIMITED",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "DEFINITIONS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CURRENCY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SCRA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EU",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ICAI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "INR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SEK",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EPS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CFO",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "INTERNAL RISKS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EV",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "MT",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CTC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CTS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "COGS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RW",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "TDS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "MW",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "MIP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "KSH",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "UPI ID",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "PAN",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CIN",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ASBA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RIB",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CDP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "LLP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CBG",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BKC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BRLM",
+    "type": "PERSON"
+  },
+  {
+    "text": "E-MAIL",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "KUSHAL SUBBAYYA HEGDE",
+    "type": "PERSON"
+  },
+  {
+    "text": "PUSHPA KUSHAL HEGDE",
+    "type": "PERSON"
+  },
+  {
+    "text": "RAJESH KUSHAL HEGDE",
+    "type": "PERSON"
+  },
+  {
+    "text": "KUSHAL HEGDE",
+    "type": "PERSON"
+  },
+  {
+    "text": "DHAULAGIRI FAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EVEREST FAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "MAKALU FAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BROAD FAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ANNAPURNA FAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "KANCHENJUNGA FAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SIZE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ELIGIBILITY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "OFFER FOR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SALE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RISKS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RISKS",
+    "type": "PERSON"
+  },
+  {
+    "text": "ISSUER",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BSE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NAME",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "REGISTRAR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BID/OFFER PERIOD",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BID/OFFE R OPENS\nON",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EVEREST\nFAMILY TRUST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EQUITY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "UP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "COLLECTIVELY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SALE OF",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "THE OFFER SHALL CONSTITUTE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EQUITY SHARE CAPITAL OF OUR COMPANY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "THE FACE VALUE OF THE EQUITY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BID/ OFFER PERIOD",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BID/OFFER OPENS ON",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CSR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ESOP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "IPO",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SCSB",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "UPI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ASM",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CIR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CFD",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "GSM",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FEMA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "QIB",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "STT",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NPCI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "AIF",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CESTAT",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NSDL",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "DIN",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FDI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FVCI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "HUF",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "IATF",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ISO",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "IST",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "LEI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NACH",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NEFT",
+    "type": "PERSON"
+  },
+  {
+    "text": "OCI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "PAT",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RBI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RTGS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "USD",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "AAS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ACC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "ADAS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BCD",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BIS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "BTA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CEA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CERC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CKM",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "CUF",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "DDUGJY",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "DFI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "DFIA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EMIS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EPCG",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FAME",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FHP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FRE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FSA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "FTA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "GVA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "GWH",
+    "type": "PERSON"
+  },
+  {
+    "text": "HVDC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "IEA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "IEC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "IMF",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "LPG",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "MVA",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "MWW",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NEP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NIP",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "OTG",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "PLI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "PMAY",
+    "type": "PERSON"
+  },
+  {
+    "text": "QSR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RDSS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RPO",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RRTS",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SAE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "SECI",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "W&C",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "WEO",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "PAT CAGR",
+    "type": "PERSON"
+  },
+  {
+    "text": "ROE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "EUR",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "UAE",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "NCL",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "PYC",
+    "type": "ORGANIZATION"
+  },
+  {
+    "text": "RHP",
+    "type": "ORGANIZATION"
+  }
+]
